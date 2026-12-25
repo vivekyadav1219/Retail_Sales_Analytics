@@ -102,4 +102,4 @@ Tests cover KPI accuracy, data quality, aggregation reconciliation, filters and 
 Dataset origin, license, currency and business context were not supplied. Confirm permission to publish the data before making the repository public. Sales are preserved as recorded; all rows reconcile to quantity × unit price × (1 − discount/100) within 0.50 source units. Profit, margins, customer retention and causal effects cannot be established from this dataset. One year of data is insufficient to establish recurring seasonality. No production deployment or commercial outcome is claimed.
 
 ## Author
-Om Rajendra Shinde — Data Analytics Portfolio
+Vivek Vijaysingh Yadav— Data Analytics Portfolio
